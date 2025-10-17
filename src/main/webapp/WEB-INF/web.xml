@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" id="WebApp_ID" version="6.0">
+  <display-name>ServletPractice</display-name>
+  
+    <servlet>
+  <servlet-name>ServletInterface</servlet-name>
+  <servlet-class>com.demo.servlet.ServletInterface</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>ServletInterface</servlet-name>
+  <url-pattern>/ServletInterface</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>GenericServletClass</servlet-name>
+  <servlet-class>com.demo.servlet.GenericServletClass</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>GenericServletClass</servlet-name>
+  <url-pattern>/GenericServletClass</url-pattern>
+  </servlet-mapping>
+  
+   <!--<servlet>
+  <servlet-name>HttpServlet1</servlet-name>
+  <servlet-class>com.demo.servlet.HttpServlet1</servlet-class>
+  </servlet>-->
+  
+  <!--  <servlet-mapping>
+  <servlet-name>HttpServlet1</servlet-name>
+  <url-pattern>/HttpServlet1</url-pattern>
+  </servlet-mapping>-->
+  
+  
+  
+
+</web-app>
